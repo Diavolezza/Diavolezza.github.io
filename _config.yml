@@ -1,0 +1,24 @@
+# Jekyll settings for diavolezza.github.io.
+# The existing pages (creepsmash/, puzzleknecht/, impressum.html, ...) have no front matter
+# and are copied unchanged. Only the blog uses layouts.
+title: Gerhard Wanner
+description: Blog über Softwareentwicklung, Green IT und meine Apps
+url: https://diavolezza.github.io
+baseurl: ""
+lang: de
+timezone: Europe/Berlin
+permalink: /blog/:year/:title/
+
+plugins:
+  - jekyll-feed
+
+# Main feed with all posts at /blog/feed.xml, plus one feed per language at
+# /feed/de.xml and /feed/en.xml (jekyll-feed puts category feeds there). dev.to imports /feed/en.xml.
+feed:
+  path: /blog/feed.xml
+  categories:
+    - de
+    - en
+
+exclude:
+  - README.md
