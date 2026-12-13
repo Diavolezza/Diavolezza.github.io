@@ -14,7 +14,7 @@ image: /blog/images/creepsmash-duell-de.jpg
 
 Die KI hat bei diesem Projekt den ganzen Code geschrieben. Meine Arbeit waren Entscheidungen, Spielgefühl und Tests mit echten Menschen. Gehakt hat es vor allem an Stellen, die man nur auf echten Geräten, mit echten Mitspielern und im Umgang mit Apple sieht. Der Code selbst war selten das Problem.
 
-![Spielszene aus CreepSmash: zwei Spielfelder mit Rennbahn-Strecke, Türmen und Creeps](/blog/images/creepsmash-duell-de.jpg)
+![Spielszene aus CreepSmash: zwei Spielfelder mit Rennbahn-Strecke, Türmen und Creeps](https://diavolezza.github.io/blog/images/creepsmash-duell-de.jpg)
 *CreepSmash auf dem iPhone: links das eigene Feld, rechts das des Gegners.*
 
 Im Sommersemester 2008 haben zehn Studierende in meinem Kurs *Informatikprojekt 2* an der HFT Stuttgart ein Tower-Defense-Spiel für mehrere Spieler gebaut: CreepSmash. Es bestand aus einem Java-Client und einem eigenen Server. Beide tauschten Textnachrichten über TCP aus, gestartet wurde der Client per Java Web Start. Wer Creeps zum Gegner schickt, erhöht sein Einkommen. Wer zu viele durchlässt, scheidet aus.
