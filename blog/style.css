@@ -18,3 +18,5 @@ code, pre { background: var(--code); font-size: 15px; }
 pre { padding: 12px; overflow-x: auto; }
 ul.posts { list-style: none; padding: 0; }
 ul.posts li { margin: 0 0 16px; }
+img { max-width: 100%; height: auto; display: block; margin: 16px 0 4px; border-radius: 6px; }
+img + em { display: block; color: var(--dim); font-size: 15px; margin-bottom: 8px; }
