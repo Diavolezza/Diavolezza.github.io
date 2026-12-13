@@ -6,7 +6,7 @@ lang: en
 categories: [en]
 tags: [ai, swift, ios, gamedev]
 translation: /blog/2026/studierendenprojekt-mit-ki-neu-gebaut/
-published: false
+published: true
 ---
 
 ## Background
