@@ -7,11 +7,15 @@ categories: [en]
 tags: [ai, swift, ios, gamedev]
 translation: /blog/2026/studierendenprojekt-mit-ki-neu-gebaut/
 published: true
+image: /blog/images/creepsmash-duell-en.jpg
 ---
 
 ## Background
 
 In this project, the AI wrote all of the code. My part was decisions, game feel and tests with real people. Where things went wrong, it was mostly in places you only see on real devices, with real players and when dealing with Apple. The code itself was rarely the problem.
+
+![A game scene from CreepSmash: two boards with a race track, towers and creeps](/blog/images/creepsmash-duell-en.jpg)
+*CreepSmash on the iPhone: your own board on the left, your opponent's on the right.*
 
 In the summer semester of 2008, ten students in my course *Informatikprojekt 2* (a software project course) at HFT Stuttgart built a multiplayer tower defense game: CreepSmash. It had a Java client and its own server. The two exchanged text messages over TCP. Players started the client with Java Web Start. If you send creeps to your opponent, your income goes up. If you let too many through, you are out.
 
