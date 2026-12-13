@@ -6,7 +6,7 @@ lang: de
 categories: [de]
 tags: [ki, swift, ios, gamedev, creepsmash]
 translation: /blog/2026/rebuilding-a-student-project-with-ai/
-published: false
+published: true
 ---
 
 ## Ausgangslage
