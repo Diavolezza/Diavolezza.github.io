@@ -17,15 +17,7 @@ Im Sommersemester 2008 haben zehn Studierende in meinem Kurs *Informatikprojekt 
 
 Es war das erfolgreichste Spiel in 20 Jahren Informatikprojekt 2. Aus meiner Sicht macht es bis heute großen Spaß.
 
-Im Herbst 2026 habe ich das Spiel mit Claude als App für iPhone, iPad und Mac neu gebaut, in Swift und ohne eigenen Server. Die wichtigsten Stationen zeigt die Tabelle.
-
-| Datum | Stand |
-| --- | --- |
-| 5. Oktober 2026 | Erster Commit mit Spielkern samt Tests, Computergegner, 6 Karten, Tönen und Logo. Am Nachmittag spielten zwei Geräte im lokalen Netz gegeneinander |
-| 13. Oktober 2026 | 3 bis 4 Spieler im lokalen Netz, mit Übergabe, wenn der Gastgeber geht |
-| 22. Oktober 2026 | Version 1.0 bei Apple eingereicht |
-| Anfang November 2026 | 1.0 im App Store, danach Bestenlisten und Erfolge in Game Center |
-| 2. Dezember 2026 | Version 1.1: online spielen über Game Center, 2 bis 4 Spieler |
+Im Herbst 2026 habe ich das Spiel mit Claude als App für iPhone, iPad und Mac neu gebaut, in Swift und ohne eigenen Server. Nach 17 Tagen lag Version 1.0 bei Apple zur Prüfung. Nach acht Wochen konnte man über Game Center online spielen.
 
 Das Projekt umfasst rund 70 Commits, etwa 16.500 Zeilen Swift, 129 automatische Tests und 2.700 Zeilen Python für Grafiken, Töne, Karten und die App-Store-Einrichtung. Bei allen 49 Commits im [öffentlichen Repository](https://github.com/Diavolezza/CreepSmashIOS) ist Claude als Co-Autor eingetragen.
 

@@ -17,15 +17,7 @@ In the summer semester of 2008, ten students in my course *Informatikprojekt 2* 
 
 It was the most successful game in 20 years of this course. I think it is still a lot of fun to play today.
 
-In autumn 2026, I rebuilt the game with Claude as an app for iPhone, iPad and Mac, in Swift and without a server of its own. The table shows the main steps.
-
-| Date | Milestone |
-| --- | --- |
-| October 5, 2026 | First commit with the game core and its tests, a computer opponent, 6 maps, sounds and a logo. In the afternoon, two devices played each other on the local network |
-| October 13, 2026 | 3 to 4 players on the local network, with handover when the host leaves |
-| October 22, 2026 | Version 1.0 submitted to Apple |
-| Early November 2026 | 1.0 in the App Store, then leaderboards and achievements in Game Center |
-| December 2, 2026 | Version 1.1: online play through Game Center, 2 to 4 players |
+In autumn 2026, I rebuilt the game with Claude as an app for iPhone, iPad and Mac, in Swift and without a server of its own. After 17 days, version 1.0 went to Apple for review. After eight weeks, people could play online through Game Center.
 
 The project has about 70 commits, about 16,500 lines of Swift, 129 automated tests and 2,700 lines of Python for graphics, sounds, maps and the App Store setup. All 49 commits in the [public repository](https://github.com/Diavolezza/CreepSmashIOS) list Claude as co-author.
 
