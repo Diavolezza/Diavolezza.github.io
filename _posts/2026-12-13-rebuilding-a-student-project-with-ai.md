@@ -31,13 +31,13 @@ The project has about 70 commits, about 16,500 lines of Swift, 129 automated tes
 
 I did not write a single line of code and read very little of it. The commits are spread over 26 days in a little more than nine weeks. I spent much less time than that. Often the work ran on the side: Claude built and tested while I worked on other things.
 
-## What Claude did well
+## Claude's strengths
 
 ### Rebuilt, not translated
 
 Claude did not convert the Java code to Swift line by line. It extracted the rules and values from the original and wrote them down in a specification: what the new version keeps and where it changes things on purpose. One example is 500 instead of 200 credits at the start, because the opening was too slow.
 
-The architecture is different from 2008. Instead of a central server, a deterministic game core without any user interface runs on every device. The devices only exchange inputs and compute in lockstep. Checksums are used to detect when devices get out of sync. This decision paid off three times: for network play, for saved games (only the setup and the inputs are saved, and resuming replays them) and for the tests.
+The architecture is different from 2008. Instead of a central server, a deterministic game core without any user interface runs on every device. The devices only exchange inputs and compute in lockstep. Checksums are used to detect when devices get out of sync. This decision paid off three times: for network play, for saved games (only the setup and the inputs are saved; resuming replays them) and for the tests.
 
 The idea came from Claude, not from me.
 
@@ -56,9 +56,9 @@ There were other things I had not expected:
 - Claude created the 9 leaderboards and 39 achievements in Game Center through the App Store Connect API, in two languages and with images. I did not do this by hand.
 - In test builds, the app writes a network log. Claude analyzed it for round-trip times, waiting times and data volume per round. In all online rounds since mid-November, no device waited more than 0.2 seconds for packets.
 
-What surprised me most was how fast the game came together, graphics included, and how fast it became stable. Most of my time went into the look of the game. I refined it a lot, but only through Claude. I also followed up on ideas.
+What surprised me most was how fast the game came together with all its graphics. It also became stable very quickly. Most of my time went into the look of the game. I refined it a lot, but only through Claude. I also followed up on ideas.
 
-## Where I had to step in
+## My interventions
 
 ### Game feel
 
